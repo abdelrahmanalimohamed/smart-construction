@@ -269,7 +269,7 @@ export default function App() {
         <header className="top">
           <button className="burger" aria-label="Menu" onClick={() => setMenu(true)}>☰</button>
           <div className="crumb">Procurement <span>›</span> <b>{TITLES[page]}</b></div>
-          <div className="user"><span className="avatar">OK</span><span className="uname">Omar Khalid<small>Procurement Officer</small></span></div>
+          <div className="user"><span className="avatar">OK</span><span className="uname">Abdelrahman Ali<small>Procurement Officer</small></span></div>
         </header>
         <main className="content">
           {PARENT[page] && <PageHead title={TITLES[page]} sub={SUBS[page]} />}
